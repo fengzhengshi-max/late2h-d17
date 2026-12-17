@@ -10,7 +10,7 @@ from pathlib import Path
 
 ENTRY = (
     "Boss, woke up two hours late, briefly considered faking my own "
-    "disappearance, chose honesty instead. Sprinting in now — so sorry."
+    "disappearance, chose honesty instead. Sprinting in now—so sorry."
 )
 
 
